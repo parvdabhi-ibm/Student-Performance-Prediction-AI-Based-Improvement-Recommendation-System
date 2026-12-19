@@ -11,7 +11,7 @@ An end-to-end **Machine Learning + Generative AI** project that predicts student
 - **Interactive Streamlit Web UI (`app.py`):** 3-tab dashboard (**Predict & AI Advisor**, **Model Evaluation**, **Dataset Insights & Charts**).
 - **Interactive CLI (`main.py`):** Single-file terminal pipeline for training, plotting, and predicting.
 - **Generative AI Advisor:** Uses `GEMINI_API_KEY` environment variable with Google's `google-genai` SDK (`gemini-2.5-flash`), plus a clearly labelled offline rule-based fallback.
-- **Executive Report:** Available in both [REPORT.md](REPORT.md) and [REPORT.pdf](REPORT.pdf).
+- **Executive Report:** Available in [PDF format](REPORT.pdf).
 
 ## Project Structure
 
@@ -30,7 +30,6 @@ Student-Performance-AI/
 ├── app.py              # Streamlit Web Dashboard UI
 ├── main.py             # Core ML + GenAI + Visualization Pipeline
 ├── requirements.txt    # Python dependencies
-├── REPORT.md           # Concise Markdown Report with Tables & Charts
 ├── REPORT.pdf          # Printable Executive PDF Report
 └── .gitignore          # GitHub-ready ignore rules
 ```
